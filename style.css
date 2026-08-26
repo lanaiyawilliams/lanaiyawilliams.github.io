@@ -4,7 +4,7 @@
 
 body {
   margin: 0;
-  background: #00ffe1;
+  background: #050505;
   color: #f30303;
   font-family: "Helvetica Neue", Arial;
 }
@@ -15,6 +15,24 @@ body {
   margin: 0 auto;
   padding: 32px 40px;
 }
+main {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(420px, 1.6fr);
+  align-items: center;
+  min-height: calc(100vh - 160px);
+  gap: clamp(32px, 5vw, 80px);
+}
+
+.sidebar {
+  width: 100%;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
 h2 {
   margin: 0;
   font-size: clamp(4rem, 10vw, 7rem);
@@ -22,22 +40,16 @@ h2 {
   font-weight: 900;
   letter-spacing: -0.04em;
   text-transform: uppercase;
-  color: #fd0303;
+  color: #06efd4;
 }
 
 .content > p {
   margin: 0;
-  color: #f04602;
+  color: #999;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
   line-height: 1.4;
-}
-h2{
-  color: #28f703; /* bright accent */
-}
-.content p {
-  color:#050711;
 }
 #interests {
   margin-top: 32px;
@@ -50,7 +62,7 @@ h2{
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: #1130cb;
+  color: #aaa;
 }
 
 #interests ul {
@@ -63,12 +75,12 @@ h2{
 }
 
 #interests li {
-  color: #f007c6;
+  color: #555;
   font-size: 1rem;
   font-weight: 600;
   padding: 10px 20px;
-  background: #5511f3;
-  border: 1px solid #e30863;
+  background: #fff;
+  border: 1px solid #ddd;
   border-radius: 100px;
   transition:
     background 0.25s ease,
@@ -78,9 +90,9 @@ h2{
 }
 
 #interests li:hover {
-  background: #1505f7;
-  color: #fe6f09;
-  border-color: #fefe03;
+  background: #000;
+  color: #fff;
+  border-color: #000;
   transform: translateY(-2px);
 }
 .sidebar-img {
